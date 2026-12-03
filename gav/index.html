@@ -158,6 +158,37 @@
     }
     .siteHeaderBuy:hover{ transform:translateY(-1px); filter:brightness(1.06); }
     .siteHeaderBuy:active{ transform:translateY(2px); box-shadow:0 2px 0 #b8a40f; }
+    .siteHeaderRight{ display:flex; align-items:center; gap:14px; }
+    .stockBadge{
+      display:inline-flex;
+      align-items:center;
+      gap:7px;
+      font-family:"Poppins","Segoe UI",Tahoma,Geneva,Verdana,sans-serif;
+      font-size:13px;
+      font-weight:700;
+      color:#fff;
+      white-space:nowrap;
+    }
+    .stockDot{
+      width:9px;
+      height:9px;
+      border-radius:50%;
+      background:#ff4b4b;
+      box-shadow:0 0 0 0 rgba(255,75,75,.7);
+      animation:stockPulse 1.4s ease-out infinite;
+    }
+    @keyframes stockPulse{
+      0%{ box-shadow:0 0 0 0 rgba(255,75,75,.7); }
+      100%{ box-shadow:0 0 0 8px rgba(255,75,75,0); }
+    }
+    /* Mobile : le header reste toujours visible en haut de l'écran */
+    @media (max-width:720px){
+      .siteHeader{ position:sticky; top:0; z-index:100; }
+      .siteHeaderInner{ gap:10px; }
+      .siteHeaderRight{ gap:10px; }
+      .stockBadge{ font-size:11px; gap:5px; }
+      .siteHeaderBuy{ padding:10px 16px; font-size:13px; }
+    }
 
     /* ===== Hero =====
        Fond orange, halo crème en rayons qui tourne lentement derrière la
@@ -314,6 +345,8 @@
       line-height:1.45;
       color:var(--dark);
     }
+    /* mots mis en avant dans la phrase (le <strong> sert au titre au-dessus) */
+    .heroPitch b{ font-weight:700; }
     .heroPitch strong{
       display:block;
       margin-bottom:6px;
@@ -988,7 +1021,10 @@
   <header class="siteHeader">
     <div class="container siteHeaderInner">
       <a class="siteHeaderLogo" href="./" aria-label="GAV — accueil"><img src="../assets/GAV1.png" width="243" height="165" alt="GAV" /></a>
-      <a class="siteHeaderBuy" href="https://www.amazon.fr/dp/B0HK561XB1?maas=maas_adg_B7326041B1F717B210B1F503FF3F55AC_afap_abs&ref_=aa_maas&tag=maas" target="_blank" rel="noopener noreferrer" data-ga-id="gav_nav_acheter">Acheter</a>
+      <div class="siteHeaderRight">
+        <span class="stockBadge"><span class="stockDot" aria-hidden="true"></span>Stock limité</span>
+        <a class="siteHeaderBuy" href="https://www.amazon.fr/dp/B0HK561XB1?maas=maas_adg_B7326041B1F717B210B1F503FF3F55AC_afap_abs&ref_=aa_maas&tag=maas" target="_blank" rel="noopener noreferrer" data-ga-id="gav_nav_acheter">Acheter</a>
+      </div>
     </div>
   </header>
 
@@ -1005,14 +1041,14 @@
         </div>
       </div>
       <div class="heroTags">
-        <p class="heroTag heroTag--main heroTag--orange">🏆 Jeu inspiré du meilleur concept internet&nbsp;: ALIBI</p>
+        <p class="heroTag heroTag--main heroTag--orange">🏆 Vainqueur du concours de Paris 2026 «&nbsp;Jeu de demain&nbsp;» catégorie Famille</p>
         <ul class="heroTagRow">
           <li class="heroTag heroTag--blue">🤗 Famille</li>
           <li class="heroTag heroTag--peach">😂 Amis</li>
           <li class="heroTag heroTag--pink">💼 Collègues</li>
         </ul>
       </div>
-      <p class="heroPitch"><strong>Ton alibi va-t-il tenir&nbsp;?</strong>Mettez-vous d’accord sur une histoire, puis répondez chacun de votre côté aux questions inventées par la police. Ayez les mêmes réponses, sinon direction la prison&nbsp;!</p>
+      <p class="heroPitch"><strong>Ton alibi va-t-il tenir&nbsp;?</strong><b>3 minutes</b> pour préparer votre <b>alibi</b>. <b>8 questions</b> pour le défendre.<br>Saurez-vous <b>penser</b> exactement comme votre <b>complice</b> sous la pression de la police&nbsp;?</p>
     </div>
 
     <div class="container">
