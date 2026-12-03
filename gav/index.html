@@ -972,11 +972,15 @@
   t.src=v;s=b.getElementsByTagName(e)[0];
   s.parentNode.insertBefore(t,s)}(window, document,'script',
   'https://connect.facebook.net/en_US/fbevents.js');
+  // Deux pixels Meta : chaque fbq('track', …) part vers les deux.
   fbq('init', '1015458067582588');
+  fbq('init', '1646850690254776');
   fbq('track', 'PageView');
   </script>
   <noscript><img height="1" width="1" style="display:none"
   src="https://www.facebook.com/tr?id=1015458067582588&ev=PageView&noscript=1"
+  /><img height="1" width="1" style="display:none"
+  src="https://www.facebook.com/tr?id=1646850690254776&ev=PageView&noscript=1"
   /></noscript>
   <!-- End Meta Pixel Code -->
 </head>
@@ -1601,18 +1605,26 @@
       function trackBuyClick(retailer, emplacement) {
         window.plausible('Achat Principale');
         window.plausible('Clic Achat', { props: { retailer, emplacement } });
+        // Meta (les deux pixels) : intention d'achat, avec la boutique et le
+        // bouton cliqué — utilisable comme conversion dans Meta Ads.
+        if (window.fbq) {
+          fbq('track', 'InitiateCheckout', {
+            content_name: 'GAV', content_category: 'Jeu de société',
+            value: 19.99, currency: 'EUR', retailer, emplacement,
+          });
+        }
       }
 
-      document.querySelectorAll('.buyBtn, .storeBtn, .stickyBuyBtn').forEach((el) => {
+      // Tous les boutons d'achat de la page : header, Amazon, Philibert,
+      // achat en direct, bouton "Commande ton jeu". Clic gauche, et clic
+      // molette / "ouvrir dans un nouvel onglet" (auxclick) aussi.
+      document.querySelectorAll('.buyBtn, .storeBtn, .stickyBuyBtn, .siteHeaderBuy').forEach((el) => {
         const retailer = el.classList.contains('philibert') ? 'philibert'
           : el.classList.contains('direct') ? 'direct' : 'amazon';
-        el.addEventListener('click', () => trackBuyClick(retailer, el.dataset.gaId || ''));
+        const track = () => trackBuyClick(retailer, el.dataset.gaId || '');
+        el.addEventListener('click', track);
+        el.addEventListener('auxclick', (e) => { if (e.button === 1) track(); });
       });
-
-      const navBuy = document.querySelector('a[data-ga-id="gav_nav_acheter"]');
-      if (navBuy) {
-        navBuy.addEventListener('click', () => trackBuyClick('amazon', 'gav_nav_acheter'));
-      }
     })();
   </script>
 
