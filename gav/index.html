@@ -367,7 +367,7 @@
       aspect-ratio:9/16;
       margin:0 auto;
       border-radius:24px;
-      background:#111 url("../assets/gav-video-poster.jpg") center / cover no-repeat;
+      background:#111 url("../assets/videogav-poster.jpg") center / cover no-repeat;
       box-shadow:0 20px 44px rgba(0,0,0,.22);
     }
     /* Invisible (opacity:0) tant que la lecture n'a pas démarré : certains
@@ -1034,8 +1034,8 @@
       <video
         class="gavVideoEl"
         id="gavVideoEl"
-        src="../assets/gav-video.mp4"
-        poster="../assets/gav-video-poster.jpg"
+        src="../assets/videogav.mp4"
+        poster="../assets/videogav-poster.jpg"
         muted
         loop
         playsinline
@@ -1347,7 +1347,7 @@
 
     const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-    // "GAV en pleine partie" (14,8 Mo) : plus d'autoplay ni de préchargement
+    // "GAV en pleine partie" (vidéo de 4,9 Mo) : plus d'autoplay ni de préchargement
     // dans le HTML — téléchargée dès l'ouverture, elle volait la bande
     // passante au hero. Lancée seulement à
     // l'approche de sa section.

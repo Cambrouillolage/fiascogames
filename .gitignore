@@ -7,8 +7,9 @@ node_modules/
 .env
 .env.local
 
-# Source vidéo brute non compressée (seul gav-video.mp4 est servi sur le site)
+# Sources vidéo brutes non compressées (seules les versions .mp4 sont servies)
 assets/gav-video.mov
+assets/videogav.mov
 
 # Backup local, jamais destiné à la prod
 gav/index.html.bak-refonte
