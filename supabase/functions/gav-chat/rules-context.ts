@@ -244,9 +244,12 @@ complicité, en famille pour un fou rire général, ou entre collègues pour
 briser la glace — GAV s'invite partout où on aime rire ensemble.
 
 **On peut jouer à combien ?**
-De 3 à autant que vous voulez — le record est de 25 joueurs autour de la
-même table. GAV s'adapte aussi bien à un apéro entre potes qu'à une soirée
-qui rassemble tout le monde.
+De 3 à autant que vous voulez. Il suffit de désigner 1 ou 2 policiers :
+tous les autres joueurs se mettent en binômes. Tous les binômes répondent
+en même temps aux mêmes questions de la police, donc ajouter des joueurs
+n'allonge pas les parties. Le record est de 25 joueurs autour de la même
+table. GAV s'adapte aussi bien à un apéro entre potes qu'à une soirée qui
+rassemble tout le monde.
 
 **Faut-il jouer un rôle ?**
 Aucun rôle à apprendre : à chaque manche, un binôme (ou une personne)

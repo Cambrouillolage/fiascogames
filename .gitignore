@@ -10,6 +10,10 @@ node_modules/
 # Sources vidéo brutes non compressées (seules les versions .mp4 sont servies)
 assets/gav-video.mov
 assets/videogav.mov
+assets/gav explication.mov
+
+# PDF source des règles (la copie servie est assets/regles/regles-gav.pdf)
+assets/Regles GAV (sans bords).pdf
 
 # Backup local, jamais destiné à la prod
 gav/index.html.bak-refonte
