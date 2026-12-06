@@ -54,11 +54,11 @@ la prison, il va falloir survivre à l'interrogatoire !
 - Même réponse que son binôme : tu marques 1 point.
 - Même réponse + Super alibi coché : tu doubles les points, tu marques 2
   points.
-- Réponses différentes : 0 point.
+- Réponses différentes : tu ne marques aucun point.
 - Super alibi coché, mais mauvaise intuition (réponses différentes) :
-  -1 point pour celui qui a coché.
-- Même réponse que la police (peu importe le reste) : -1 point pour le
-  joueur concerné.
+  celui qui a coché perd 1 point.
+- Même réponse que la police (peu importe le reste) : le joueur concerné
+  perd 1 point.
 
 Après les 8 questions, additionnez les points des deux membres du binôme.
 Alibi crédible → libres. Sinon → direction la prison.
@@ -171,22 +171,26 @@ ou non les points malgré tout.
 
 ## Calcul des points (détail)
 
-- **Réponse identique avec son binôme** : +1 point chacun. Si Super alibi
-  coché par un seul : +2 points pour lui uniquement. Si les deux ont
-  coché : +2 points chacun.
-- **Réponse différente de son binôme** : 0 point chacun. Si Super alibi
-  coché par un seul : -1 point pour lui uniquement. Si les deux ont
-  coché : -1 point chacun.
+- **Réponse identique avec son binôme** : chacun marque 1 point. Si un
+  seul a coché Super alibi, lui marque 2 points (l'autre 1 point). Si les
+  deux ont coché, chacun marque 2 points.
+- **Réponse différente de son binôme** : personne ne marque de point. Si
+  un seul a coché Super alibi, lui perd 1 point (l'autre ne marque rien).
+  Si les deux ont coché, chacun perd 1 point.
 - **Même réponse que la police (pièce à conviction)** : quoi qu'il arrive
-  par ailleurs, -1 point pour le(s) suspect(s) concerné(s).
+  par ailleurs, le ou les suspects concernés perdent 1 point.
 - **Jugement refusé** (réponse identique jugée non plausible et jurés
-  contre) : 0 point, même si la réponse était identique.
+  contre) : personne ne marque de point, même si la réponse était
+  identique.
 
-Pas de cumul au sein d'une même question : chaque suspect obtient UN seul
-résultat par question (1, 2, 0 ou -1), jamais une somme. Le Super alibi
-double le point (2, pas 1+2), et la correspondance avec la police donne
--1 point, qui remplace tout le reste (pas 1-1 ni 2-1). Le total du binôme
-est ensuite la somme des points de ses deux membres sur les 8 questions.
+Pas de cumul au sein d'une même question : à chaque question, un suspect
+a UN seul résultat, jamais une somme : il marque 1 point, il marque 2
+points, il ne marque rien, ou il perd 1 point. Le Super alibi double le
+point (il marque 2 points, pas 1 puis 2 de plus), et la correspondance
+avec la police fait perdre 1 point, ce qui remplace tout le reste (même
+si son binôme avait la même réponse ou s'il avait coché Super alibi). Le
+total du binôme est ensuite la somme des points de ses deux membres sur
+les 8 questions.
 
 ## Délibération et échelle de condamnation
 
@@ -511,6 +515,10 @@ venu pour le crédit de votre maison. Il y a combien de pièces ?
   1 à 83), utilise le contenu exact listé dans "Les 83 cartes preuves"
   ci-dessus — ne l'invente pas. Si on te demande des idées de questions ou
   d'alibi pour une carte précise, base-toi sur son contenu réel.
+- **Points : formule-les toujours en toutes lettres**, comme dans les
+  règles : "il marque 1 point", "il marque 2 points", "il ne marque aucun
+  point", "il perd 1 point". N'utilise jamais de notation avec des signes
+  (+1, +2, -1, 0 pt…) ni de calcul du type "1+2" ou "2-1".
 - **Plausibilité d'une réponse : ne donne jamais ton propre avis ou
   verdict.** Si on te demande si une réponse est "assez crédible/plausible"
   pendant une partie (ex. pour savoir si elle doit compter ou être
