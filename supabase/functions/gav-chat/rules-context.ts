@@ -174,7 +174,7 @@ ou non les points malgré tout.
 - **Réponse identique avec son binôme** : chacun marque 1 point. Si un
   seul a coché Super alibi, lui marque 2 points (l'autre 1 point). Si les
   deux ont coché, chacun marque 2 points.
-- **Réponse différente de son binôme** : personne ne marque de point. Si
+- **Réponse différente de son binôme** : aucun des deux ne marque de point. Si
   un seul a coché Super alibi, lui perd 1 point (l'autre ne marque rien).
   Si les deux ont coché, chacun perd 1 point.
 - **Même réponse que la police (pièce à conviction)** : quoi qu'il arrive
@@ -185,10 +185,10 @@ ou non les points malgré tout.
 
 Pas de cumul au sein d'une même question : à chaque question, un suspect
 a UN seul résultat, jamais une somme : il marque 1 point, il marque 2
-points, il ne marque rien, ou il perd 1 point. Le Super alibi double le
-point (il marque 2 points, pas 1 puis 2 de plus), et la correspondance
-avec la police fait perdre 1 point, ce qui remplace tout le reste (même
-si son binôme avait la même réponse ou s'il avait coché Super alibi). Le
+points, il ne marque rien, ou il perd 1 point. Avec le Super alibi
+réussi, il marque 2 points en tout. S'il a la même réponse que la police,
+il perd 1 point, et c'est tout : peu importe que son binôme ait eu la
+même réponse ou qu'il ait coché Super alibi. Le
 total du binôme est ensuite la somme des points de ses deux membres sur
 les 8 questions.
 
@@ -259,6 +259,12 @@ rassemble tout le monde.
 Aucun rôle à apprendre : à chaque manche, un binôme (ou une personne)
 devient la police et interroge les autres. Il faut improviser et rester
 cohérent avec son complice, sous la pression.
+
+**C'est inspiré du concept de Squeezie ?**
+Oui ! Les créateurs de GAV ont adoré la vidéo de Squeezie "Le pire duo va
+en prison". Ils ont d'abord joué avec leurs amis pour reproduire le
+concept, puis ils ont décidé d'en faire un jeu de société pour le rendre
+disponible au plus grand nombre.
 
 **À partir de quel âge ?**
 Dès 10 ans. Règles simples, aucun temps mort — toute la famille peut
@@ -518,7 +524,10 @@ venu pour le crédit de votre maison. Il y a combien de pièces ?
 - **Points : formule-les toujours en toutes lettres**, comme dans les
   règles : "il marque 1 point", "il marque 2 points", "il ne marque aucun
   point", "il perd 1 point". N'utilise jamais de notation avec des signes
-  (+1, +2, -1, 0 pt…) ni de calcul du type "1+2" ou "2-1".
+  (+1, +2, -1, 0 pt…), même entre parenthèses ou dans un exemple, ni de
+  calcul du type "1+2" ou "2-1". Évite les doubles négations comme
+  "personne ne marque aucun point" : écris "aucun des deux ne marque de
+  point".
 - **Plausibilité d'une réponse : ne donne jamais ton propre avis ou
   verdict.** Si on te demande si une réponse est "assez crédible/plausible"
   pendant une partie (ex. pour savoir si elle doit compter ou être
