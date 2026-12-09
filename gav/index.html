@@ -619,6 +619,10 @@
     .buyBtn.philibert{background:#fff; color:var(--dark); border:2px solid var(--dark); box-shadow:0 5px 0 var(--dark), 0 12px 22px rgba(0,0,0,.14)}
     .buyBtn.philibert:active{box-shadow:0 1px 0 var(--dark), 0 4px 10px rgba(0,0,0,.12)}
     .buyLogoImg{display:block; height:26px; width:auto}
+    .buyBtn.ludimatch{background:linear-gradient(180deg, #8a4fef, #6a2fd0); box-shadow:0 5px 0 #4a1f97, 0 12px 22px rgba(106,47,208,.3)}
+    .buyBtn.ludimatch:active{box-shadow:0 1px 0 #4a1f97, 0 4px 10px rgba(106,47,208,.26)}
+    /* logo rond sur fond noir : le cercle masque les coins */
+    .buyLogoRound{display:block; width:34px; height:34px; border-radius:50%; flex:0 0 auto}
     .buyBtn.direct{background:linear-gradient(180deg, var(--orange-2), var(--orange)); box-shadow:0 5px 0 #b34f09, 0 12px 22px rgba(234,111,17,.3)}
     .buyBtn.direct:active{box-shadow:0 1px 0 #b34f09, 0 4px 10px rgba(234,111,17,.26)}
     .buyLogo{flex:0 0 auto; background-size:contain; background-repeat:no-repeat; background-position:center}
@@ -1057,7 +1061,10 @@
           <span class="buyLogo amazon" aria-hidden="true"></span>Acheter sur Amazon
         </a>
         <a class="buyBtn philibert" href="https://www.philibertnet.com/fr/fiasco-games/182733-gav-garde-a-vue-3770043150013.html" target="_blank" rel="noopener noreferrer" aria-label="Acheter sur Philibert" data-ga-id="gav_hero_buy_philibert">
-          Acheter sur <img class="buyLogoImg" src="../assets/philibert-logo-280.png" width="280" height="118" alt="Philibert" loading="lazy" decoding="async" />
+          <img class="buyLogoImg" src="../assets/philibert-logo-280.png" width="280" height="118" alt="" loading="lazy" decoding="async" />Acheter sur Philibert
+        </a>
+        <a class="buyBtn ludimatch" href="https://ludimatch.fr/produit/gav-garde-a-vue/" target="_blank" rel="noopener noreferrer" aria-label="Acheter sur Ludimatch" data-ga-id="gav_hero_buy_ludimatch">
+          <img class="buyLogoRound" src="../assets/ludimatch-logo-96.jpg" width="96" height="96" alt="" loading="lazy" decoding="async" />Acheter sur Ludimatch
         </a>
         <a class="buyBtn direct" href="https://buy.stripe.com/7sY9ATdylgh40Oz53H18c01" target="_blank" rel="noopener noreferrer" aria-label="Acheter en direct" data-ga-id="gav_hero_buy_direct">Acheter en direct</a>
       </div>
@@ -1651,11 +1658,12 @@
         }
       }
 
-      // Tous les boutons d'achat de la page : header, Amazon, Philibert,
+      // Tous les boutons d'achat de la page : header, Amazon, Philibert, Ludimatch,
       // achat en direct, bouton "Commande ton jeu". Clic gauche, et clic
       // molette / "ouvrir dans un nouvel onglet" (auxclick) aussi.
       document.querySelectorAll('.buyBtn, .storeBtn, .stickyBuyBtn, .siteHeaderBuy').forEach((el) => {
         const retailer = el.classList.contains('philibert') ? 'philibert'
+          : el.classList.contains('ludimatch') ? 'ludimatch'
           : el.classList.contains('direct') ? 'direct' : 'amazon';
         const track = () => trackBuyClick(retailer, el.dataset.gaId || '');
         el.addEventListener('click', track);
