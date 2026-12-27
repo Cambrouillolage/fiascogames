@@ -266,6 +266,13 @@ en prison". Ils ont d'abord joué avec leurs amis pour reproduire le
 concept, puis ils ont décidé d'en faire un jeu de société pour le rendre
 disponible au plus grand nombre.
 
+**Est-ce que ça ressemble au concept internet "Qui aura le meilleur alibi ?" ?**
+Oui, GAV s'en inspire, avec des différences : des cartes preuves et des
+questions toujours nouvelles pour une rejouabilité infinie, et un vrai rôle
+pour le policier, qui prépare ses questions pièges et mène
+l'interrogatoire. Le concept du meilleur alibi, en jeu de société,
+directement chez toi !
+
 **À partir de quel âge ?**
 Dès 10 ans. Règles simples, aucun temps mort — toute la famille peut
 jouer, et les ados adorent piéger leurs parents.
